@@ -1,0 +1,116 @@
+Davi de Almeida 1° DA - Exercícios de JavaScript
+
+1. Verificar se o número é positivo
+
+const numero1 = 5;
+
+if (numero1 > 0) {
+    console.log("O número é positivo.");
+}
+
+
+2. Verificar se o número é par
+
+const numero2 = 8;
+
+if (numero2 % 2 === 0) {
+    console.log("O número é par.");
+}
+
+
+3. Verificar se o usuário é maior de idade
+
+const idade = 20;
+
+if (idade >= 18) {
+    console.log("Maior de idade.");
+}
+
+
+4. Verificar se dois números são iguais
+
+const a = 10;
+const b = 10;
+
+if (a === b) {
+    console.log("Os números são iguais.");
+}
+
+
+5. Verificar se uma letra é vogal
+
+const letra = "a";
+
+if (
+    letra === "a" ||
+    letra === "e" ||
+    letra === "i" ||
+    letra === "o" ||
+    letra === "u"
+) {
+    console.log("É uma vogal.");
+}
+
+
+6. Verificar se um número está entre 0 e 100
+
+const numero6 = 55;
+
+if (numero6 >= 0 && numero6 <= 100) {
+    console.log("Número entre 0 e 100.");
+}
+
+
+7. Verificar se um número é múltiplo de 3
+
+const numero7 = 9;
+
+if (numero7 % 3 === 0) {
+    console.log("É múltiplo de 3.");
+}
+
+
+8. Verificar se um número é negativo
+
+const numero8 = -4;
+
+if (numero8 < 0) {
+    console.log("Número negativo.");
+}
+
+
+9. Verificar se uma senha está correta
+
+const senha = "1234";
+
+if (senha === "1234") {
+    console.log("Senha correta.");
+}
+
+
+10. Verificar se um ano é bissexto
+
+const ano = 2024;
+
+if ((ano % 4 === 0 && ano % 100 !== 0) || ano % 400 === 0) {
+    console.log("Ano bissexto.");
+}
+
+
+11. Verificar se um número é maior que outro
+
+const x = 15;
+const y = 10;
+
+if (x > y) {
+    console.log("x é maior que y.");
+}
+
+
+12. Verificar se um aluno foi aprovado (nota mínima 6.0)
+
+const nota = 7.5;
+
+if (nota >= 6.0) {
+    console.log("Aluno aprovado.");
+}
